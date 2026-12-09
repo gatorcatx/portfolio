@@ -10,10 +10,14 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/portfoliopic.png
 imagealt: Comparing Warren vs Pratt truss bridges
 --- 
+> **Executive Summary**
+> The goal of this project was to design a lightweight steel truss for a 12 m pedestrian bridge in Ithaca. It had to carry a 30 kN pedestrian load with a factor of safety of at least 2.0 and deflect no more than 25 mm, while using as little material as possible. I compared two common truss types, the Warren and the Pratt, both 2.5 m tall with six 2 m panels. I analyzed each with the method of joints, analyzed the members against yielding and buckling, and calculated deflection with the unit-load method, first under the pedestrian load and then with the self-weight of the steel included. I chose the Warren truss, made of A36 steel pipe in two standard sizes. Each truss weighs 163.8 kg (327.6 kg for the bridge), has a lowest factor of safety of 2.94 and deflects only 2.95 mm at midspan, so it meets every requirement while using less steel and fewer members than the Pratt. Its design is limited by buckling, and my next step would be lowering the truss height to 2.0 m to make it even lighter.
 
-> The Ithaca community is planning to construct a lightweight pedestrian bridge across a 12m  gorge. The bridge must carry its design load and support pedestrians safely while minimizing the amount of material used in its construction.
+> **Goal**
 
-> I have been hired to develop a suitable truss design!
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a 12m  gorge. The bridge must carry its design load and support pedestrians safely while minimizing the amount of material used in its construction.
+
+I have been hired to develop a suitable truss design!
 
 **Design specifications:**
 
@@ -216,5 +220,11 @@ My Warren design meets every requirement with room to spare. The lowest FS is 2.
 
 > **Final drawing**
 
+![finaldrawing](/portfolio/assets/images/finaldrawing.png)
+
+
 Links to original hand sketches and spreadsheet:
+* https://drive.google.com/file/d/1T5ZCzmcjjYl5SmsaZfK6wTFzwZ9NRZEO/view?usp=sharing 
+* https://docs.google.com/spreadsheets/d/1L0oE6TVDZX0icaR-uVzG_69-ab3VYfjrDWjAlblfdm0/edit?usp=sharing 
+
 
