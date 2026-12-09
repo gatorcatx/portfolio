@@ -38,7 +38,7 @@ I ruled out the Howe truss because its diagonals carry compression and its verti
 
 The Pratt truss is the opposite of the Howe. Its diagonals carry tension, and its shorter verticals carry compression, which makes it efficient in steel. The Warren truss has no verticals. It uses diagonals that alternate between tension and compression, so it needs fewer members and joints than a Pratt of the same span.
 
-For both designs I used a height of 2.5 m, in the middle of the allowed 2.0 to 3.0 m range. A taller truss lowers the forces in the top and bottom chords, but it also makes the diagonals longer, and longer members in compression buckle more easily. 2.5 m balances those two effects. I split the span into 6 panels of 2 m because this matches the 2 m bridge width, so floor beams can sit at each bottom joint. 
+For both designs I used a height of 2.5 m, in the middle of the allowed 2.0 to 3.0 m range. A taller truss lowers the forces in the top and bottom chords, but it also makes the diagonals longer, and longer members in compression buckle more easily. I split the span into 6 panels of 2 m because this matches the 2 m bridge width, so floor beams can sit at each bottom joint. 
 
 ![Trusses](/portfolio/assets/images/portfoliopic.png)
 
@@ -113,3 +113,108 @@ Here is my table for the Warren truss:
 Here is my table for the Pratt truss:
 
 ![prattexcel1](/portfolio/assets/images/prattexcel1.png)
+
+> **Deflection (Unit-Load Method)**
+
+To check that the bridge doesn't sag too much, I calculated the vertical deflection at midspan (joint D) using the unit-load method, also called the virtual work method.
+
+Here are the steps for the unit load method:
+
+Find the real force N in every member under the actual loads. I already did this with the method of joints.
+Remove the real loads, put a single 1 kN downward load at the joint where I want the deflection (joint D), and find the force n in every member again with the method of joints.
+Combine them with this formula: Deflection = sum of (N x n x L) / (A x E)
+
+N is the real member force, n is the member force from the unit load, L is the member length, A is the cross-sectional area and E is the elastic modulus. 
+
+I placed the unit load at D because the truss and its loading are symmetric, so the largest deflection happens at the midpoint.
+
+Here are my calculations for the Warren truss:
+
+![warrenunitload1](/portfolio/assets/images/warrenunitload1.png)
+
+![warrenunitload2](/portfolio/assets/images/warrenunitload2.png)
+
+Here are my calculations for the Pratt truss:
+
+![prattunitload1](/portfolio/assets/images/prattunitload1.png)
+
+![prattunitload2](/portfolio/assets/images/prattunitload2.png)
+
+Here are my calculations for deflection of the Warren truss:
+
+![warrenexcelunitload](/portfolio/assets/images/warrenexcelunitload.png)
+
+Here are my calculations for deflection of the Pratt truss:
+
+![prattexcelunitload](/portfolio/assets/images/prattexcelunitload.png)
+
+Both trusses deflect less than 3 mm, which is much less than the 25 mm limit. Therefore, deflection does not limit this design.
+
+> **Mass and Self Weight**
+
+The design requirements say to include the self-weight of the truss members in the final verification. So far, all my calculations used only the 15 kN pedestrian load on each truss. 
+
+Mass = ρ × A × L
+
+Weight = mass x 9.81 m/s^2
+
+Total self-weight of one truss:
+Warren: 163.8 kg x 9.81 = 1.61 kN
+Pratt: 168.4 kg x 9.81 = 1.65 kN
+
+The method of joints only works with loads applied at the joints. So I split each member's weight in half and applied one half at each of its two end joints. The load at each joint is the sum of the half-weights of every member connected to it.
+
+Here is my diagram for the Warren truss self load:
+
+![warrenselfload](/portfolio/assets/images/warrenselfload.png)
+
+Here is my diagram for the Pratt truss self load:
+
+![prattselfload](/portfolio/assets/images/prattselfload.png)
+
+I used AI to help set up my method-of-joints equations in a spreadsheet for the self-weight case, using the same joint equations as my hand calculations.
+
+Here are my calculations for the Warren truss:
+
+![warrenselfloadexcel](/portfolio/assets/images/warrenselfloadexcel.png)
+
+Here are my calculations for the Pratt truss:
+
+![prattselfloadexcel](/portfolio/assets/images/prattselfloadexcel.png)
+
+> **Design comparison and choice**
+
+With both trusses fully analyzed, including self-weight, I compared them on the criteria from the design requirements. All values are for one truss, with pedestrian load plus self-weight.
+
+Warren truss
+Mass: 163.8 kg (327.6 kg for both trusses)
+Lowest factor of safety: 2.94 
+Midspan deflection: 2.95 mm
+Members: 23
+Joints: 13
+Pipe sizes used: 2
+
+Pratt truss
+Mass: 168.4 kg (336.8 kg for both trusses)
+Lowest factor of safety: 3.66 
+Midspan deflection: 3.24 mm
+Members: 25 
+Joints: 14
+Pipe sizes used: 3
+
+Both trusses meet every requirement: FS ≥ 2.0, deflection ≤ 25 mm, rigid, and symmetric. So my choice comes down to minimizing material.
+
+I chose the Warren truss, for these reasons:
+
+1. It is lighter: the Warren uses 9.2 kg less steel for the whole bridge.
+2. It is stiffer: it deflects 2.95 mm compared to 3.24 mm for the Pratt.
+3. It is simpler to build: it has two fewer members and one fewer joint per truss. It also uses only two pipe sizes instead of three.
+
+> **Iterations/next steps**
+
+My Warren design meets every requirement with room to spare. The lowest FS is 2.94 (2.0 required), and the deflection is 2.95 mm (25 mm allowed). That suggests it could be made lighter. If I continued, I would lower the truss height to 2.0 m. I hypothesize this would be better, because the diagonals would be shorter. That makes them lighter and harder to buckle, which is good because the bridge’s main mode of failure right now is through buckling. 
+
+> **Final drawing**
+
+Links to original hand sketches and spreadsheet:
+
