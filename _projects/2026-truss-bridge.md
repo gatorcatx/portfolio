@@ -11,6 +11,7 @@ image: /assets/images/portfoliopic.png
 imagealt: Comparing Warren vs Pratt truss bridges
 --- 
 > **Executive Summary**
+
 > The goal of this project was to design a lightweight steel truss for a 12 m pedestrian bridge in Ithaca. It had to carry a 30 kN pedestrian load with a factor of safety of at least 2.0 and deflect no more than 25 mm, while using as little material as possible. I compared two common truss types, the Warren and the Pratt, both 2.5 m tall with six 2 m panels. I analyzed each with the method of joints, analyzed the members against yielding and buckling, and calculated deflection with the unit-load method, first under the pedestrian load and then with the self-weight of the steel included. I chose the Warren truss, made of A36 steel pipe in two standard sizes. Each truss weighs 163.8 kg (327.6 kg for the bridge), has a lowest factor of safety of 2.94 and deflects only 2.95 mm at midspan, so it meets every requirement while using less steel and fewer members than the Pratt. Its design is limited by buckling, and my next step would be lowering the truss height to 2.0 m to make it even lighter.
 
 > **Goal**
@@ -105,7 +106,7 @@ Compression members can fail by yielding or by buckling, so I took the lower of 
 Yield capacity = σy x A
 Buckling load, Pcr = π^2 x E x I / (K x L)^2
 
-Every member is pinned at both ends, so K = 1.0 and the equivalence length is the full member length. For every compression member in this design, the buckling load is much lower than the yield capacity, so the structure fails by buckling first.
+Every member is pinned at both ends, so K = 1.0 and the effective length is the full member length. For every compression member in this design, the buckling load is much lower than the yield capacity, so the structure fails by buckling first.
 
 Factor of safety = capacity / member force. A member passes when FS ≥ 2.0.
 
@@ -124,9 +125,9 @@ To check that the bridge doesn't sag too much, I calculated the vertical deflect
 
 Here are the steps for the unit load method:
 
-Find the real force N in every member under the actual loads. I already did this with the method of joints.
-Remove the real loads, put a single 1 kN downward load at the joint where I want the deflection (joint D), and find the force n in every member again with the method of joints.
-Combine them with this formula: Deflection = sum of (N x n x L) / (A x E)
+1. Find the real force N in every member under the actual loads. I already did this with the method of joints.
+2. Remove the real loads, put a single 1 kN downward load at the joint where I want the deflection (joint D), and find the force n in every member again with the method of joints.
+3. Combine them with this formula: Deflection = sum of (N x n x L) / (A x E)
 
 N is the real member force, n is the member force from the unit load, L is the member length, A is the cross-sectional area and E is the elastic modulus. 
 
@@ -191,20 +192,20 @@ Here are my calculations for the Pratt truss:
 With both trusses fully analyzed, including self-weight, I compared them on the criteria from the design requirements. All values are for one truss, with pedestrian load plus self-weight.
 
 Warren truss
-Mass: 163.8 kg (327.6 kg for both trusses)
-Lowest factor of safety: 2.94 
-Midspan deflection: 2.95 mm
-Members: 23
-Joints: 13
-Pipe sizes used: 2
+* Mass: 163.8 kg (327.6 kg for both trusses)
+* Lowest factor of safety: 2.94 
+* Midspan deflection: 2.95 mm
+* Members: 23
+* Joints: 13
+* Pipe sizes used: 2
 
 Pratt truss
-Mass: 168.4 kg (336.8 kg for both trusses)
-Lowest factor of safety: 3.66 
-Midspan deflection: 3.24 mm
-Members: 25 
-Joints: 14
-Pipe sizes used: 3
+* Mass: 168.4 kg (336.8 kg for both trusses)
+* Lowest factor of safety: 3.66 
+* Midspan deflection: 3.24 mm
+* Members: 25 
+* Joints: 14
+* Pipe sizes used: 3
 
 Both trusses meet every requirement: FS ≥ 2.0, deflection ≤ 25 mm, rigid, and symmetric. So my choice comes down to minimizing material.
 
@@ -224,7 +225,7 @@ My Warren design meets every requirement with room to spare. The lowest FS is 2.
 
 
 Links to original hand sketches and spreadsheet:
-* https://drive.google.com/file/d/1T5ZCzmcjjYl5SmsaZfK6wTFzwZ9NRZEO/view?usp=sharing 
+* 
 * https://docs.google.com/spreadsheets/d/1L0oE6TVDZX0icaR-uVzG_69-ab3VYfjrDWjAlblfdm0/edit?usp=sharing 
 
 
