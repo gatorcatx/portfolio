@@ -16,7 +16,9 @@ imagealt: Comparing Warren vs Pratt truss bridges
 > I have been hired to develop a suitable truss design!
 
 **Design specifications:**
-![Design Specifications](/assets/images/designspecs.png)
+
+![Design Specifications](/portfolio/assets/images/designspecs.png)
+
 In addition, the design must be rigid, constructed from straight members connected by idealized pin joints, and symmetrical about the centerline of the bridge. 
 
 Loading conditions:
@@ -36,7 +38,8 @@ I ruled out the Howe truss because its diagonals carry compression and its verti
 The Pratt truss is the opposite of the Howe. Its diagonals carry tension, and its shorter verticals carry compression, which makes it efficient in steel. The Warren truss has no verticals. It uses diagonals that alternate between tension and compression, so it needs fewer members and joints than a Pratt of the same span.
 
 For both designs I used a height of 2.5 m, in the middle of the allowed 2.0 to 3.0 m range. A taller truss lowers the forces in the top and bottom chords, but it also makes the diagonals longer, and longer members in compression buckle more easily. 2.5 m balances those two effects. I split the span into 6 panels of 2 m because this matches the 2 m bridge width, so floor beams can sit at each bottom joint. 
-![Trusses](/assets/images/portfoliopic.png)
+
+![Trusses](/portfolio/assets/images/portfoliopic.png)
 
 > **Method of Joints**
 
@@ -44,12 +47,16 @@ I first found the force in every member with the method of joints.
 Each truss carries 15 kN spread over 6 panels, so each interior bottom joint (B, C, D, E, F) carries 2.5 kN downward. The end joints A and G each carry 1.25 kN.
 
 I started with the Warren truss first:
-![warrenmojpt1](/assets/images/warrenmojpt1.png)
-![warrenmojpt2](/assets/images/warrenmojpt2.png)
+
+![warrenmojpt1](/portfolio/assets/images/warrenmojpt1.png)
+
+![warrenmojpt2](/portfolio/assets/images/warrenmojpt2.png)
 
 Then I calculated the Pratt truss:
-![prattmojpt1](/assets/images/prattmojpt1.png)
-![prattmojpt2](/assets/images/prattmojpt2.png)
+
+![prattmojpt1](/portfolio/assets/images/prattmojpt1.png)
+
+![prattmojpt2](/portfolio/assets/images/prattmojpt2.png)
 
 
 
