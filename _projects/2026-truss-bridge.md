@@ -225,7 +225,6 @@ My Warren design meets every requirement with room to spare. The lowest FS is 2.
 
 
 Links to original hand sketches and spreadsheet:
-* 
+* https://drive.google.com/file/d/1IsGKvO6YCuTiovVt54Xpj1Zi3F7muy-C/view?usp=sharing
 * https://docs.google.com/spreadsheets/d/1L0oE6TVDZX0icaR-uVzG_69-ab3VYfjrDWjAlblfdm0/edit?usp=sharing 
-
 
